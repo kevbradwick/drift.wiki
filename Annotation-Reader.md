@@ -6,4 +6,4 @@ If the PHP class property name does not match the field name in the data array, 
 
     @Drift\String(field="some_other_name")
 
-All other options within the type specifier are used to set options on the [type class](https://github.com/kevbradwick/drift/tree/master/src/Types)
+All other options within the type specifier are used to set options on the [type class](https://github.com/kevbradwick/drift/tree/master/src/Types).
