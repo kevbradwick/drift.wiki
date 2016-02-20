@@ -1,2 +1,4 @@
 * [Overview](https://github.com/kevbradwick/drift/wiki/Overview)
-* [Annotation Reader](https://github.com/kevbradwick/drift/wiki/Annotation-Reader)
+* Readers
+    * [Annotation Reader](https://github.com/kevbradwick/drift/wiki/Annotation-Reader)
+    * [YAML Reader](https://github.com/kevbradwick/drift/wiki/YAML-Reader)
