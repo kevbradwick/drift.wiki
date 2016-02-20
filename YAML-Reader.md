@@ -1,21 +1,23 @@
 The following example demonstrates mapping between a YAML file and a PHP class;
 
-    fixtures\Movie:
-      title:
-        type: string
-        field: film_title
+```yaml
+fixtures\Movie:
+  title:
+    type: string
+    field: film_title
 
-      releaseDate:
-        type: date
-        field: release_date
-        options:
-          format: "Y-m-d H:i:s"
+  releaseDate:
+    type: date
+    field: release_date
+    options:
+      format: "Y-m-d H:i:s"
 
-      rating:
-        type: string
+  rating:
+    type: string
 
-      cast:
-        type: array
+  cast:
+    type: array
+```
 
 ```php
 class Movie
