@@ -39,6 +39,7 @@ use Drift\Mapper;
 use Drift\Reader\AnnotationReader;
 
 $mapper = new Mapper(new AnnotationReader());
+$mapper->enableDotNotation(true);
 $mapper->setData([
     'title' => 'Predator',
     'release' => ['date' => 'January 1, 1988'],
