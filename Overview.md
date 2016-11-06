@@ -24,7 +24,7 @@ class Movie
     /**
      * @Drift\Date(
      *     format="F j, Y",
-     *     field="release_date"
+     *     field="release.date"
      * )
      * @var \DateTime
      */
@@ -41,7 +41,7 @@ use Drift\Reader\AnnotationReader;
 $mapper = new Mapper(new AnnotationReader());
 $mapper->setData([
     'title' => 'Predator',
-    'release_date' => 'January 1, 1988'
+    'release' => ['date' => 'January 1, 1988'],
 ]);
 
 $movie = $mapper->instantiate(Movie::class);
